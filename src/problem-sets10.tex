@@ -1,0 +1,47 @@
+\documentclass[UTF8]{ctexart}
+\usepackage{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{array,booktabs}
+\geometry{a4paper,margin=2.5cm}
+
+\begin{document}
+
+\begin{center}
+\LARGE\bfseries 第十二章作业题单
+\end{center}
+
+\begin{center}
+\itshape 教材《概率论与数理统计》（第五版）\quad 第十二章习题（pp.321--322）\\[2pt]
+本次作业：第 3、5、6、10、11 题
+\end{center}
+
+\section*{第十二章\quad 随机过程}
+
+\begin{enumerate}
+\renewcommand{\labelenumi}{\textbf{\arabic{enumi}.}}
+
+\setcounter{enumi}{2}
+\item 设随机过程 $X(t)=\mathrm{e}^{-At}$，$t>0$，其中 $A$ 是在区间 $(0,a)$ 上服从均匀分布的随机变量，试求 $X(t)$ 的均值函数和自相关函数.
+
+\setcounter{enumi}{4}
+\item 已知随机过程 $\{X(t),t\in T\}$ 的均值函数 $\mu_X(t)$ 和协方差函数 $C_X(t_1,t_2)$，而 $\varphi(t)$ 是普通的函数，试求随机过程 $Y(t)=X(t)+\varphi(t)$ 的均值函数和协方差函数.
+
+\item 给定一随机过程 $\{X(t),t\in T\}$ 和常数 $a$，试以 $X(t)$ 的自相关函数表示出随机过程 $Y(t)=X(t+a)-X(t)$，$t\in T$ 的自相关函数.
+
+\setcounter{enumi}{9}
+\item 设 $X(t)$ 与 $Y(t)$，$t>0$ 是两个相互独立的，分别具有强度 $\lambda$ 和 $\mu$ 的泊松过程，试证
+\[
+S(t)=X(t)+Y(t)
+\]
+是具有强度 $\lambda+\mu$ 的泊松过程.
+
+\item 设 $\{W(t),t\geqslant 0\}$ 是以 $\sigma^2$ 为参数的维纳过程，求下列过程的协方差函数：
+\begin{enumerate}
+\item[(1)] $W(t)+At$，$A$ 为常数.
+\item[(2)] $W(t)+Xt$，$X$ 为与 $\{W(t),t\geqslant 0\}$ 相互独立的标准正态随机变量.
+\item[(3)] $aW(t/a^2)$，$a$ 为正常数.
+\end{enumerate}
+
+\end{enumerate}
+
+\end{document}
