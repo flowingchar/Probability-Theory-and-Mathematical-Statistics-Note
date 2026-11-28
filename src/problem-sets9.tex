@@ -1,0 +1,134 @@
+\documentclass[UTF8]{ctexart}
+\usepackage{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{array,booktabs}
+\geometry{a4paper,margin=2.5cm}
+
+\begin{document}
+
+\begin{center}
+\LARGE\bfseries 第九章作业题单
+\end{center}
+
+\begin{center}
+\itshape 教材《概率论与数理统计》（第五版）\quad 第九章习题（pp.261--266）\\[2pt]
+本次作业：第 2、4、6、8、9、11、16 题
+\end{center}
+
+\section*{第九章\quad 方差分析及回归分析}
+
+以下约定各个习题均符合涉及的方差分析模型或回归分析模型所要求的条件.
+
+\begin{enumerate}
+\renewcommand{\labelenumi}{\textbf{\arabic{enumi}.}}
+
+\setcounter{enumi}{1}
+\item 为了寻找飞机控制板上仪器表的最佳布置，试验了三个方案，观察领航员在紧急情况的反应时间（以 $1/10\ \mathrm{s}$ 计），随机地选择 28 名领航员，得到他们对于不同的布置方案的反应时间如下：
+\begin{center}
+\begin{tabular}{l|llllllllllll}
+方案 I & 14 & 13 & 9 & 15 & 11 & 13 & 14 & 11 & & & & \\
+\hline
+方案 II & 10 & 12 & 7 & 11 & 8 & 12 & 9 & 10 & 13 & 9 & 10 & 9\\
+\hline
+方案 III & 11 & 5 & 9 & 10 & 6 & 8 & 8 & 7 & & & &
+\end{tabular}
+\end{center}
+试在显著性水平 0.05 下检验各个方案的反应时间有无显著差异. 若有差异，试求 $\mu_1-\mu_2$，$\mu_1-\mu_3$，$\mu_2-\mu_3$ 的置信水平为 0.95 的置信区间.
+
+\setcounter{enumi}{3}
+\item 一试验用来比较 4 种不同药品解除外科手术后疼痛的延续时间（以 h 计），结果如下表：
+\begin{center}
+\begin{tabular}{c|ccccc}
+药品 & \multicolumn{5}{c}{时间长度（h）}\\
+\hline
+A & 8 & 6 & 4 & 2 & \\
+B & 6 & 6 & 4 & 4 & \\
+C & 8 & 10 & 10 & 10 & 12\\
+D & 4 & 4 & 2 & &
+\end{tabular}
+\end{center}
+试在显著性水平 $\alpha=0.05$ 下检验各种药品对解除疼痛的延续时间有无显著差异.
+
+\setcounter{enumi}{5}
+\item 下表给出某种化工过程在三种浓度、四种温度水平下得率（以 \% 计）的数据：
+\begin{center}
+\begin{tabular}{c|cc|cc|cc|cc}
+ & \multicolumn{8}{c}{温度（因素 $B$）}\\
+\hline
+浓度（因素 $A$） & \multicolumn{2}{c|}{10℃} & \multicolumn{2}{c|}{24℃} & \multicolumn{2}{c|}{38℃} & \multicolumn{2}{c}{52℃}\\
+\hline
+2\% & 14 & 10 & 11 & 11 & 13 & 9 & 10 & 12\\
+4\% & 9 & 7 & 10 & 8 & 7 & 11 & 6 & 10\\
+6\% & 5 & 11 & 13 & 14 & 12 & 13 & 14 & 10
+\end{tabular}
+\end{center}
+试在显著性水平 $\alpha=0.05$ 下检验：在不同浓度下得率的均值是否有显著差异，在不同温度下得率的均值是否有显著差异，交互作用的效应是否显著.
+
+\setcounter{enumi}{7}
+\item 下表数据是退火温度 $x$（以 ℃ 计）对黄铜延性 $Y$ 效应的试验结果，$Y$ 是以延长度计算的.
+\begin{center}
+\begin{tabular}{c|cccccc}
+$x$（℃） & 300 & 400 & 500 & 600 & 700 & 800\\
+\hline
+$y$（\%） & 40 & 50 & 55 & 60 & 67 & 70
+\end{tabular}
+\end{center}
+画出散点图并求 $Y$ 对于 $x$ 的线性回归方程.
+
+\item 在钢线碳含量对于电阻的效应的研究中，得到以下的数据：
+\begin{center}
+\begin{tabular}{c|ccccccc}
+碳含量 $x$（\%） & 0.10 & 0.30 & 0.40 & 0.55 & 0.70 & 0.80 & 0.95\\
+\hline
+20℃ 时电阻 $y$（$\mu\Omega$） & 15 & 18 & 19 & 21 & 22.6 & 23.8 & 26
+\end{tabular}
+\end{center}
+\begin{enumerate}
+\item[(1)] 画出散点图.
+\item[(2)] 求线性回归方程 $\hat{y}=\hat{a}+\hat{b}x$.
+\item[(3)] 求 $\varepsilon$ 的方差 $\sigma^2$ 的无偏估计.
+\item[(4)] 检验假设 $H_0:b=0$，$H_1:b\neq 0$.
+\item[(5)] 若回归效果显著，求 $b$ 的置信水平为 0.95 的置信区间.
+\item[(6)] 求 $x=0.50$ 处 $\mu(x)$ 的置信水平为 0.95 的置信区间.
+\item[(7)] 求 $x=0.50$ 处观察值 $Y$ 的置信水平为 0.95 的预测区间.
+\end{enumerate}
+
+\setcounter{enumi}{10}
+\item 蟋蟀用一个翅膀在另一翅膀上快速地滑动，从而发出吱吱喳喳的叫声. 生物学家知道叫声的频率 $x$ 与气温 $Y$ 具有线性关系. 下表列出了 15 对频率与气温间的对应关系的观察结果：
+\begin{center}
+\begin{tabular}{c|llllllll}
+频率 $x_i$（叫声数/s） & 20.0 & 16.0 & 19.8 & 18.4 & 17.1 & 15.5 & 14.7 & 17.1\\
+\hline
+气温 $y_i$（℃） & 31.4 & 22.0 & 34.1 & 29.1 & 27.0 & 24.0 & 20.9 & 27.8
+\end{tabular}
+\end{center}
+\begin{center}
+\begin{tabular}{c|lllllll}
+频率 $x_i$（叫声数/s） & 15.4 & 16.2 & 15.0 & 17.2 & 16.0 & 17.0 & 14.4\\
+\hline
+气温 $y_i$（℃） & 20.8 & 28.5 & 26.4 & 28.1 & 27.0 & 28.6 & 24.6
+\end{tabular}
+\end{center}
+试求 $Y$ 关于 $x$ 的线性回归方程.
+
+\setcounter{enumi}{15}
+\item 某种化工产品的得率 $Y$ 与反应温度 $x_1$、反应时间 $x_2$ 及某反应物浓度 $x_3$ 有关. 今得试验结果如下表所示，其中 $x_1,x_2,x_3$ 均为二水平且均以编码形式表达.
+\begin{center}
+\begin{tabular}{c|cccccccc}
+$x_1$ & $-1$ & $-1$ & $-1$ & $-1$ & 1 & 1 & 1 & 1\\
+\hline
+$x_2$ & $-1$ & $-1$ & 1 & 1 & $-1$ & $-1$ & 1 & 1\\
+\hline
+$x_3$ & $-1$ & 1 & $-1$ & 1 & $-1$ & 1 & $-1$ & 1\\
+\hline
+得率 & 7.6 & 10.3 & 9.2 & 10.2 & 8.4 & 11.1 & 9.8 & 12.6
+\end{tabular}
+\end{center}
+\begin{enumerate}
+\item[(1)] 设 $\mu(x_1,x_2,x_3)=b_0+b_1x_1+b_2x_2+b_3x_3$，求 $Y$ 的多元线性回归方程.
+\item[(2)] 若认为反应时间不影响得率，即认为 $\mu(x_1,x_2,x_3)=\beta_0+\beta_1x_1+\beta_3x_3$，求 $Y$ 的多元线性回归方程.
+\end{enumerate}
+
+\end{enumerate}
+
+\end{document}
