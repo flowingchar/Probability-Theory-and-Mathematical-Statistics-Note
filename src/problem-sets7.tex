@@ -1,0 +1,90 @@
+\documentclass[UTF8]{ctexart}
+\usepackage{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{array,booktabs}
+\geometry{a4paper,margin=2.5cm}
+
+\begin{document}
+
+\begin{center}
+\LARGE\bfseries 第七章作业题单
+\end{center}
+
+\begin{center}
+\itshape 教材《概率论与数理统计》（盛聚等）\quad 第七章习题（pp.176--179）\\[2pt]
+本次作业：第 2、5、10、12、16、19、22、25 题
+\end{center}
+
+\section*{第七章\quad 参数估计}
+
+\begin{enumerate}
+\renewcommand{\labelenumi}{\textbf{\arabic{enumi}.}}
+
+\setcounter{enumi}{1}
+\item 设 $X_1,X_2,\cdots,X_n$ 为总体的一个样本，$x_1,x_2,\cdots,x_n$ 为一相应的样本值. 求下列各总体的概率密度或分布律中的未知参数的矩估计量和矩估计值.
+\begin{enumerate}
+\item[(1)] $f(x)=\begin{cases}\theta c^\theta x^{-(\theta+1)}, & x>c,\\ 0, & \text{其他},\end{cases}$ 其中 $c>0$ 为已知，$\theta>1$，$\theta$ 为未知参数.
+\item[(2)] $f(x)=\begin{cases}\sqrt{\theta}\,x^{\sqrt{\theta}-1}, & 0\leqslant x\leqslant 1,\\ 0, & \text{其他},\end{cases}$ 其中 $\theta>0$，$\theta$ 为未知参数.
+\item[(3)] $P\{X=x\}=\dbinom{m}{x}p^x(1-p)^{m-x}$，$x=0,1,2,\cdots,m$，其中 $0<p<1$，$p$ 为未知参数.
+\end{enumerate}
+
+\setcounter{enumi}{4}
+\item 设某种电子器件的寿命（以 h 计）$T$ 服从双参数的指数分布，其概率密度为
+\[
+f(t)=\begin{cases}\dfrac{1}{\theta}\mathrm{e}^{-(t-c)/\theta}, & t\geqslant c,\\[6pt] 0, & \text{其他},\end{cases}
+\]
+其中 $c,\theta$（$c,\theta>0$）为未知参数. 自一批这种器件中随机地取 $n$ 件进行寿命试验. 设它们的失效时间依次为 $x_1\leqslant x_2\leqslant\cdots\leqslant x_n$.
+\begin{enumerate}
+\item[(1)] 求 $c$ 与 $\theta$ 的最大似然估计值.
+\item[(2)] 求 $c$ 与 $\theta$ 的矩估计量.
+\end{enumerate}
+
+\setcounter{enumi}{9}
+\item 设 $X_1,X_2,\cdots,X_n$ 是来自总体 $X$ 的一个样本，设 $E(X)=\mu$，$D(X)=\sigma^2$.
+\begin{enumerate}
+\item[(1)] 确定常数 $c$，使 $c\displaystyle\sum_{i=1}^{n-1}(X_{i+1}-X_i)^2$ 为 $\sigma^2$ 的无偏估计.
+\item[(2)] 确定常数 $c$，使 $\overline{X}^2-cS^2$ 是 $\mu^2$ 的无偏估计（$\overline{X}$，$S^2$ 是样本均值和样本方差）.
+\end{enumerate}
+
+\item 设 $X_1,X_2,X_3,X_4$ 是来自均值为 $\theta$ 的指数分布总体的样本，其中 $\theta$ 未知. 设有估计量
+\begin{align*}
+T_1&=\frac{1}{6}(X_1+X_2)+\frac{1}{3}(X_3+X_4),\\
+T_2&=\frac{1}{5}(X_1+2X_2+3X_3+4X_4),\\
+T_3&=\frac{1}{4}(X_1+X_2+X_3+X_4).
+\end{align*}
+\begin{enumerate}
+\item[(1)] 指出 $T_1,T_2,T_3$ 中哪几个是 $\theta$ 的无偏估计量.
+\item[(2)] 在上述 $\theta$ 的无偏估计中指出哪一个较为有效.
+\end{enumerate}
+
+\setcounter{enumi}{15}
+\item 设某种清漆的 9 个样品，其干燥时间（以 h 计）分别为
+\begin{center}
+6.0\quad 5.7\quad 5.8\quad 6.5\quad 7.0\quad 6.3\quad 5.6\quad 6.1\quad 5.0
+\end{center}
+设干燥时间总体服从正态分布 $N(\mu,\sigma^2)$. 在下述情况下，求 $\mu$ 的置信水平为 0.95 的置信区间.
+\begin{enumerate}
+\item[(1)] 若由以往经验知 $\sigma=0.6\ (\mathrm{h})$.
+\item[(2)] 若 $\sigma$ 为未知.
+\end{enumerate}
+
+\setcounter{enumi}{18}
+\item 设 $X_1,X_2,\cdots,X_n$ 是来自分布 $N(\mu,\sigma^2)$ 的样本，$\mu$ 已知，$\sigma$ 未知.
+\begin{enumerate}
+\item[(1)] 验证 $\displaystyle\sum_{i=1}^{n}(X_i-\mu)^2/\sigma^2\sim\chi^2(n)$. 利用这一结果构造 $\sigma^2$ 的置信水平为 $1-\alpha$ 的置信区间.
+\item[(2)] 设 $\mu=6.5$，且有样本值 7.5，2.0，12.1，8.8，9.4，7.3，1.9，2.8，7.0，7.3. 试求 $\sigma$ 的置信水平为 0.95 的置信区间.
+\end{enumerate}
+
+\setcounter{enumi}{21}
+\item 研究两种固体燃料火箭推进器的燃烧率. 设两者都服从正态分布，并且已知燃烧率的标准差均近似地为 $0.05\ \mathrm{cm/s}$，取样本容量 $n_1=n_2=20$. 得燃烧率的样本均值分别为 $\overline{x}_1=18\ \mathrm{cm/s}$，$\overline{x}_2=24\ \mathrm{cm/s}$，设两样本独立. 求两燃烧率总体均值差 $\mu_1-\mu_2$ 的置信水平为 0.99 的置信区间.
+
+\item
+\begin{enumerate}
+\item[(1)] 求第 16 题中 $\mu$ 的置信水平为 0.95 的单侧置信上限.
+\item[(2)] 求第 21 题中 $\mu_1-\mu_2$ 的置信水平为 0.95 的单侧置信下限.
+\item[(3)] 求第 23 题中方差比 $\sigma_A^2/\sigma_B^2$ 的置信水平为 0.95 的单侧置信上限.
+\end{enumerate}
+
+\end{enumerate}
+
+\end{document}
